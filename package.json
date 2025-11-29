@@ -1,0 +1,57 @@
+{
+    "name": "qubik-themes",
+    "displayName": "Qubik Themes",
+    "publisher": "qnbhd",
+    "author": {
+      "name": "Konstantin Templin",
+      "url": "https://github.com/qnbhd"
+    },
+    "description": "Modern dual-theme set (Dark & Light) Qubik theme",
+    "version": "0.0.1",
+    "license": "MIT",
+
+    "repository": {
+      "type": "git",
+      "url": "https://github.com/qnbhd/qubik-vscode-theme.git"
+    },
+
+    "homepage": "https://github.com/qnbhd/qubik-vscode-theme",
+    "bugs": {
+      "url": "https://github.com/qnbhd/qubik-vscode-theme/issues"
+    },
+
+    "engines": {
+      "vscode": "^1.74.0"
+    },
+
+    "categories": [
+      "Themes"
+    ],
+
+    "keywords": [
+      "theme",
+      "dark theme",
+      "light theme",
+      "qubik",
+      "zed theme",
+      "minimal",
+      "modern"
+    ],
+
+    "icon": "logo.png",
+
+    "contributes": {
+      "themes": [
+        {
+          "label": "Qubik Dark",
+          "uiTheme": "vs-dark",
+          "path": "./themes/qubik-dark-color-theme.json"
+        },
+        {
+          "label": "Qubik Light",
+          "uiTheme": "vs",
+          "path": "./themes/qubik-light-color-theme.json"
+        }
+      ]
+    }
+  }
